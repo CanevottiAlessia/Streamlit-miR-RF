@@ -227,7 +227,7 @@ At the top of the Criteria page, the **Criteria setup** buttons define the start
 | **miRBase-full**         | Complete miRBase catalogue (miRBase-full); evidence criteria are disabled.    |
 | **miRBase-HC**           | miRBase high-confidence subset (miRBase-HC); evidence criteria are disabled.                     |
 | **MirGeneDB**            | MirGeneDB database; evidence criteria are disabled.                                   |
-| **Kim et al. optimised** | Optimal configuration for maximum F1-score on the Kim et al. in vitro Microprocessor assay (See supplementary Dataset S16 in Canevotti et al.).                                |
+| **Kim et al. optimised** | Optimal configuration for maximum F1-score on the Kim et al. in vitro Microprocessor assay (See supplementary Dataset S14 in Canevotti et al.).                                |
 | **Custom**               | Allows the user to manually select and tune the evidence criteria.                           |
 
 For database-driven presets, the conservation, expression and structural-class criteria are intentionally disabled. In the tables with evaluation metrics these configurations are labelled   **<Database-name> + filters**, because the retained set is defined by the selected database source and any active sidebar filters, but criteria are not applied.
